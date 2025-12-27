@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>نتائج الامتحانات</title>
+<style>
+body{
+  font-family: Arial;
+  background:#f2f6fb;
+}
+.box{
+  width:400px;
+  margin:50px auto;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+}
+button{
+  width:100%;
+  padding:10px;
+  background:#0b5ed7;
+  color:#fff;
+  border:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h3>نتائج امتحانات معاهد رعاية الفنية للتمريض</h3>
+
+  <input id="seat" placeholder="رقم الجلوس"><br><br>
+  <input id="nid" placeholder="الرقم القومي"><br><br>
+
+  <button onclick="show()">عرض النتيجة</button>
+
+  <div id="res"></div>
+</div>
+
+<script>
+function show(){
+  var seat = document.getElementById("seat").value;
+  var nid  = document.getElementById("nid").value;
+
+  if(seat=="101" && nid=="29901011234567"){
+    document.getElementById("res").innerHTML =
+    "الاسم: أحمد محمد<br>التقدير: جيد جدًا<br>الحالة: ناجح";
+  }else{
+    document.getElementById("res").innerHTML =
+    "❌ البيانات غير صحيحة";
+  }
+}
+</script>
+
+</body>
+</html>
